@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sair por aí: um diário de lugares, encontros e pequenas fugas da rotina." />
+  <title>sair por aí — diário de pequenas fugas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="sair por aí, início"><span class="brand-mark">↗</span><span>sair<br /><em>por aí</em></span></a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#historias">Histórias</a><a href="#guias">Guias</a><a href="#sobre">Sobre mim</a>
+    </nav>
+    <a class="header-cta" href="#newsletter">receba as próximas <span>→</span></a>
+    <button class="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> diário de pequenas fugas</p>
+        <h1>O mundo fica<br /><i>melhor</i> quando<br />a gente sai.</h1>
+        <p class="hero-intro">Crônicas, achados e roteiros para quem gosta de trocar o caminho conhecido por uma boa história.</p>
+        <a class="round-link" href="#historias" aria-label="Descer para as histórias">↓</a>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85" alt="Pessoa caminhando em uma estrada entre montanhas" />
+        <div class="photo-note"><span>01</span><span>onde a estrada<br />me levou desta vez</span></div>
+      </div>
+      <div class="hero-stamp">sem<br />pressa<br /><strong>↗</strong></div>
+    </section>
+
+    <section class="ticker" aria-label="Temas do blog"><div class="ticker-track">CIDADE &nbsp;✳&nbsp; NATUREZA &nbsp;✳&nbsp; COMIDA &nbsp;✳&nbsp; ENCONTROS &nbsp;✳&nbsp; CIDADE &nbsp;✳&nbsp; NATUREZA &nbsp;✳&nbsp; COMIDA &nbsp;✳&nbsp; ENCONTROS &nbsp;✳&nbsp;</div></section>
+
+    <section class="stories wrap" id="historias">
+      <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> escritos recentes</p><h2>Para ler<br /><i>sem hora.</i></h2></div><p class="section-aside">Coisas que encontrei<br />quando resolvi ir.</p></div>
+      <div class="filter-row" role="group" aria-label="Filtrar histórias"><button class="filter active" data-filter="all">todas</button><button class="filter" data-filter="cidade">cidade</button><button class="filter" data-filter="natureza">natureza</button><button class="filter" data-filter="comida">comida</button></div>
+      <div class="article-grid" id="article-grid">
+        <article class="article-card featured" data-category="cidade"><a href="#"><div class="article-image"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85" alt="Rua movimentada em uma cidade ao entardecer" /><span class="article-number">01</span></div><div class="article-meta"><span>cidade · 6 min</span><span>12.08.26</span></div><h3>Uma tarde qualquer em<br />São Paulo — e tudo o que<br />ela acabou revelando.</h3><p class="read-more">ler história <span>↗</span></p></a></article>
+        <article class="article-card" data-category="natureza"><a href="#"><div class="article-image"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=85" alt="Montanhas sob um céu azul claro" /><span class="article-number">02</span></div><div class="article-meta"><span>natureza · 4 min</span><span>04.08.26</span></div><h3>O caminho mais bonito<br />nem sempre está no mapa.</h3><p class="read-more">ler história <span>↗</span></p></a></article>
+        <article class="article-card" data-category="comida"><a href="#"><div class="article-image"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=85" alt="Prato de massa artesanal em uma mesa" /><span class="article-number">03</span></div><div class="article-meta"><span>comida · 3 min</span><span>28.07.26</span></div><h3>Comer bem é uma<br />forma de prestar atenção.</h3><p class="read-more">ler história <span>↗</span></p></a></article>
+      </div>
+      <p class="empty-state" id="empty-state">Nenhuma história encontrada nesta categoria.</p>
+    </section>
+
+    <section class="quote-band" id="sobre"><div class="quote-wrap"><p class="eyebrow light"><span class="eyebrow-dot"></span> uma nota de quem vai</p><blockquote>“Eu saio para<br /><i>me encontrar</i><br />em outros lugares.”</blockquote><div class="quote-signature"><span>Andressa<br /><small>autora deste diário</small></span><span class="signature-mark">a.</span></div></div></section>
+
+    <section class="newsletter wrap" id="newsletter"><div><p class="eyebrow"><span class="eyebrow-dot"></span> uma carta de vez em quando</p><h2>Chega de ficar<br /><i>só olhando pela janela.</i></h2></div><form id="newsletter-form"><label for="email">Seu melhor e-mail</label><div class="email-row"><input id="email" type="email" placeholder="voce@email.com" required /><button type="submit" aria-label="Assinar newsletter">→</button></div><p class="form-message" aria-live="polite"></p></form></section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand" href="#top"><span class="brand-mark">↗</span><span>sair<br /><em>por aí</em></span></a><p>feito com curiosidade<br />e um pouco de coragem.</p><span class="footer-year">© 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
